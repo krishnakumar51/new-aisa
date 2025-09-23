@@ -1,0 +1,87 @@
+# Multi-Agent Automation Framework - Requirements for Python 3.11.7
+# Compatible with Python 3.11.7 - Production Ready Dependencies
+
+# Core Framework Dependencies
+fastapi>=0.104.1,<0.105.0
+uvicorn[standard]>=0.24.0,<0.25.0
+python-multipart>=0.0.6,<0.1.0
+aiofiles>=23.2.1,<24.0.0
+python-dotenv>=1.0.0,<1.1.0
+
+# LangGraph Dependencies - Exact versions for Python 3.11.7 compatibility
+langgraph>=0.2.20,<0.3.0
+langchain-core>=0.3.0,<0.4.0
+langchain>=0.3.0,<0.4.0
+langchain-community>=0.3.0,<0.4.0
+langchain-anthropic>=0.3.0,<0.4.0
+langsmith>=0.1.17,<0.2.0
+
+# LangGraph checkpoint storage
+langgraph-checkpoint-sqlite>=2.0.0,<3.0.0
+
+# Database & Storage
+aiosqlite>=0.20.0,<0.22.0
+sqlalchemy>=2.0.23,<2.1.0
+
+# Automation Drivers  
+selenium>=4.15.0,<5.0.0
+webdriver-manager>=4.0.1,<5.0.0
+playwright>=1.40.0,<1.41.0
+Appium-Python-Client>=3.1.0,<4.0.0
+
+# OCR & Image Processing
+Pillow>=10.1.0,<11.0.0
+pytesseract>=0.3.10,<0.4.0
+opencv-python>=4.8.1.78,<4.9.0
+numpy>=1.24.4,<1.25.0
+
+# PDF Processing
+PyPDF2>=3.0.1,<4.0.0
+pdfplumber>=0.9.0,<1.0.0
+pdf2image>=1.16.3,<2.0.0
+
+# HTTP & API Clients
+requests>=2.31.0,<3.0.0
+aiohttp>=3.9.0,<4.0.0
+httpx>=0.25.2,<0.26.0
+
+# Data Validation & Serialization
+pydantic>=2.5.0,<3.0.0
+typing-extensions>=4.8.0,<5.0.0
+
+# Logging & Monitoring
+structlog>=23.2.0,<24.0.0
+python-json-logger>=2.0.7,<3.0.0
+
+# System Utilities
+psutil>=5.9.6,<6.0.0
+platformdirs>=4.0.0,<5.0.0
+pathlib2>=2.3.7,<3.0.0
+
+# Mobile Automation Specific
+uiautomator2>=3.0.0,<4.0.0
+
+# Development Dependencies (Optional)
+pytest>=7.4.3,<8.0.0
+pytest-asyncio>=0.21.1,<0.22.0
+pytest-mock>=3.12.0,<4.0.0
+
+# Environment Management
+python-decouple>=3.8,<4.0
+
+# Date & Time Utilities
+pendulum>=2.1.2,<3.0.0
+
+# Enhanced CLI Support
+click>=8.1.7,<9.0.0
+rich>=13.7.0,<14.0.0
+
+# File System Monitoring
+watchdog>=3.0.0,<4.0.0
+
+# Data Processing
+pandas>=2.1.4,<3.0.0
+openpyxl>=3.1.2,<4.0.0
+
+# Network & Communication
+websockets>=12.0,<13.0
